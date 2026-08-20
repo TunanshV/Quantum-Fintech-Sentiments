@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# macOS
+.DS_Store
+
+# Large model binaries — too big for GitHub (use Git LFS or share separately)
+models/finbert_model/
+models/*.pt
+models/*.h5
+models/*.keras
+models/finbert_embeddings.npy
+
+# Pickle & tokenizer files (can be regenerated)
+models/*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (usually large CSVs — add to LFS or share separately)
+# Uncomment if you want to exclude raw data:
+# data/
+
+# Output prediction CSVs (large)
+outputs/predictions_*.csv
